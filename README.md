@@ -2,6 +2,10 @@
 
 Basit iki rollü (ADMIN, ECZACI) eczane takip uygulaması. Monorepo içinde NestJS API ve Next.js web istemcisi bulunur.
 
+## Depo konumu
+- Bu çalışma ortamında proje kök dizini `/workspace/deneme` altındadır. Klasörün içinde `apps/api` (NestJS API) ve `apps/web` (Next.js) alt dizinleri ile `docker-compose.yml` ve diğer destek dosyaları bulunur.
+- Projeyi başka bir makineye taşırken bu kökü koruyacak şekilde `git clone <repo-url>` veya ZIP indirip açmanız yeterlidir.
+
 ## Hızlı Başlangıç
 
 1. Bağımlılıklar: `pnpm install` (veya `npm install`).
