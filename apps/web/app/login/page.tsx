@@ -21,6 +21,8 @@ export default function LoginPage() {
       });
       setToken(res.accessToken, res.role);
       if (res.role === 'ADMIN') router.push('/admin/pharmacies');
+      else if (res.role === 'SALES') router.push('/sales/agreements');
+      else if (res.role === 'MANAGER') router.push('/manager/agreements');
       else router.push('/eczaci/patients');
     } catch (err: any) {
       setError(err.message);

@@ -4,6 +4,8 @@ import { Pharmacy } from './pharmacy.entity';
 export enum UserRole {
   ADMIN = 'ADMIN',
   ECZACI = 'ECZACI',
+  SALES = 'SALES',
+  MANAGER = 'MANAGER',
 }
 
 @Entity({ name: 'users' })
