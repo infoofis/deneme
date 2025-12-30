@@ -6,10 +6,14 @@ import { User } from './common/entities/user.entity';
 import { Patient } from './common/entities/patient.entity';
 import { TrackingItem } from './common/entities/tracking-item.entity';
 import { PendingPharmacy } from './common/entities/pending-pharmacy.entity';
+import { Agreement } from './common/entities/agreement.entity';
+import { AgreementTemplate } from './common/entities/agreement-template.entity';
+import { PharmacyAssignment } from './common/entities/pharmacy-assignment.entity';
 import { AuthModule } from './auth/auth.module';
 import { AdminModule } from './admin/admin.module';
 import { EczaciModule } from './eczaci/eczaci.module';
 import { SeedService } from './seed.service';
+import { AgreementsModule } from './agreements/agreements.module';
 
 @Module({
   imports: [
@@ -24,7 +28,16 @@ import { SeedService } from './seed.service';
         username: config.get('DB_USER', 'postgres'),
         password: config.get('DB_PASSWORD', 'postgres'),
         database: config.get('DB_NAME', 'ilactakip'),
-        entities: [Pharmacy, User, Patient, TrackingItem, PendingPharmacy],
+        entities: [
+          Pharmacy,
+          User,
+          Patient,
+          TrackingItem,
+          PendingPharmacy,
+          Agreement,
+          AgreementTemplate,
+          PharmacyAssignment,
+        ],
         synchronize: true,
       }),
     }),
@@ -32,6 +45,7 @@ import { SeedService } from './seed.service';
     AuthModule,
     AdminModule,
     EczaciModule,
+    AgreementsModule,
   ],
   providers: [SeedService],
 })
